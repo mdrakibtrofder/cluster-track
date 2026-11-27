@@ -1,0 +1,47 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IDE and OS
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Flutter / Dart / Pub related
+**/doc/api/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+/coverage/
+**/ios/Flutter/.last_build_id
+
+# Symbolication / obfuscation output
+app.*.symbols
+app.*.map.json
+
+# Android build artifacts and local config
+/android/app/debug
+/android/app/profile
+/android/app/release
+**/android/local.properties
+
+# Android signing secrets
+**/android/key.properties
+*.jks
+*.keystore
